@@ -22,8 +22,8 @@
 ||web.facebook.com^$important
 ||api.instagram.com^$important
 ||graph-fallback.facebook.com^$important
-||cmp.inmobi.com^$important
-||cdn.taboola.com^$important
+||inmobi.com^$important
+||taboola.com^$important
 ||tlh.gedidigital.it^$important
 ||googleadservice.com^$important
 ||www.datadoghq-browser-agent.com^$important
