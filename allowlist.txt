@@ -1,0 +1,17 @@
+@@||locationhistory-pa.googleapis.com^
+@@||ilcorsaronero.link^
+@@||objectstorage.eu-milan-1.oraclecloud.com^
+@@||s76up19h05is.zapto.org^
+@@||iwmapapi.americanexpress.com^
+@@||avisageng-colis-webexternal.pickup-services.com^
+@@||go.oracle.com^
+@@||*.filen.net^
+@@||*.filen-2.net^
+@@||*.filen.io^
+@@||*.filen-3.net^
+@@||*.filen-4.net^
+@@||*.filen-5.net^
+@@||*.filen-1.net^
+@@||omns.americanexpress.com^$important
+@@||collector.subito.it^$important
+@@||locationhistoryaggregates-pa.googleapis.com^$important
