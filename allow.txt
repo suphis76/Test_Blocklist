@@ -16,4 +16,3 @@
 @@||omns.americanexpress.com^$important
 @@||collector.subito.it^$important
 @@||locationhistoryaggregates-pa.googleapis.com^$important
-@@||suphis.it^$important
