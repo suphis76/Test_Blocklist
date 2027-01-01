@@ -1,4 +1,3 @@
-! TEST
 @@||locationhistory-pa.googleapis.com^$important
 @@||ilcorsaronero.link^$important
 @@||objectstorage.eu-milan-1.oraclecloud.com^$important
