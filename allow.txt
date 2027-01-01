@@ -16,3 +16,6 @@
 @@||omns.americanexpress.com^$important
 @@||collector.subito.it^$important
 @@||locationhistoryaggregates-pa.googleapis.com^$important
+@@||path3.xtracloud.net^$important
+@@||path1.xtracloud.net^$important
+@@||path2.xtracloud.net^$important
