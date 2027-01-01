@@ -20,3 +20,4 @@
 @@||path1.xtracloud.net^$important
 @@||path2.xtracloud.net^$important
 @@||semanticlocation-pa.googleapis.com
+@@||locationhistoryplacedetails-pa.googleapis.com
